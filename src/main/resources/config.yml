@@ -1,0 +1,13 @@
+# Balance every new player starts with
+starting-balance: 0
+
+# Built-in sidebar that shows "Bal: x". Leave false if your lives/reputation
+# scoreboard already draws the "Bal:" line (use CoinsPlugin#getBalances() or
+# listen to BalanceChangeEvent to update it).
+scoreboard:
+  enabled: false
+
+key:
+  # Item model for the key, e.g. "coins:key" when the bundled resource pack is used.
+  # Leave empty to show a plain tripwire hook.
+  item-model: ""
